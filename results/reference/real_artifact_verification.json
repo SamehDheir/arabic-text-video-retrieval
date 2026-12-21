@@ -1,0 +1,241 @@
+{
+  "data_root": "data/local",
+  "checks_total": 44,
+  "checks_passed": 44,
+  "checks_failed": 0,
+  "checks": [
+    {
+      "check": "all required source, metadata, index, and evaluation files exist",
+      "passed": true,
+      "details": "files=14"
+    },
+    {
+      "check": "paragraph subset has 1,003 unique video IDs",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check": "all paragraph records are from the test split",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check": "paragraph, text input, and text index order match",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check": "paragraph and video index order match",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check": "documented normalization reconstructs all stored Arabizi model inputs",
+      "passed": true,
+      "details": "exact=1003/1003"
+    },
+    {
+      "check": "controlled Control exactly matches the original Arabizi input",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check": "controlled prefix treatment changes 990 queries",
+      "passed": true,
+      "details": "changed=990"
+    },
+    {
+      "check": "controlled input IDs match the paragraph order",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check": "english text embeddings have expected shape, finite values, and unit norms",
+      "passed": true,
+      "details": "shape=(1003, 1024); norms=0.9999999..1.0000001"
+    },
+    {
+      "check": "msa text embeddings have expected shape, finite values, and unit norms",
+      "passed": true,
+      "details": "shape=(1003, 1024); norms=0.9999999..1.0000001"
+    },
+    {
+      "check": "palestinian text embeddings have expected shape, finite values, and unit norms",
+      "passed": true,
+      "details": "shape=(1003, 1024); norms=0.9999999..1.0000001"
+    },
+    {
+      "check": "arabizi text embeddings have expected shape, finite values, and unit norms",
+      "passed": true,
+      "details": "shape=(1003, 1024); norms=0.9999999..1.0000001"
+    },
+    {
+      "check": "video embeddings have expected shape, finite values, and unit norms",
+      "passed": true,
+      "details": "shape=(1003, 1024); norms=0.9999999..1.0000001"
+    },
+    {
+      "check": "multilingual paired test table contains all 24 pair/metric comparisons",
+      "passed": true,
+      "details": "rows=24; unique_pairs=6"
+    },
+    {
+      "check": "english similarity matrix is reproduced from the real embeddings",
+      "passed": true,
+      "details": "max_abs_error=0"
+    },
+    {
+      "check": "english Recall@1 reproduces the recorded metric",
+      "passed": true,
+      "details": "recomputed=48.055832502; recorded=48.055832502"
+    },
+    {
+      "check": "english Recall@5 reproduces the recorded metric",
+      "passed": true,
+      "details": "recomputed=72.681954138; recorded=72.681954138"
+    },
+    {
+      "check": "english Recall@10 reproduces the recorded metric",
+      "passed": true,
+      "details": "recomputed=79.860418744; recorded=79.860418744"
+    },
+    {
+      "check": "english MRR reproduces the recorded metric",
+      "passed": true,
+      "details": "recomputed=0.591526952; recorded=0.591526952"
+    },
+    {
+      "check": "msa similarity matrix is reproduced from the real embeddings",
+      "passed": true,
+      "details": "max_abs_error=0"
+    },
+    {
+      "check": "msa Recall@1 reproduces the recorded metric",
+      "passed": true,
+      "details": "recomputed=34.197407777; recorded=34.197407777"
+    },
+    {
+      "check": "msa Recall@5 reproduces the recorded metric",
+      "passed": true,
+      "details": "recomputed=59.621136590; recorded=59.621136590"
+    },
+    {
+      "check": "msa Recall@10 reproduces the recorded metric",
+      "passed": true,
+      "details": "recomputed=68.693918245; recorded=68.693918245"
+    },
+    {
+      "check": "msa MRR reproduces the recorded metric",
+      "passed": true,
+      "details": "recomputed=0.461584225; recorded=0.461584225"
+    },
+    {
+      "check": "palestinian similarity matrix is reproduced from the real embeddings",
+      "passed": true,
+      "details": "max_abs_error=0"
+    },
+    {
+      "check": "palestinian Recall@1 reproduces the recorded metric",
+      "passed": true,
+      "details": "recomputed=24.027916251; recorded=24.027916251"
+    },
+    {
+      "check": "palestinian Recall@5 reproduces the recorded metric",
+      "passed": true,
+      "details": "recomputed=42.572283151; recorded=42.572283151"
+    },
+    {
+      "check": "palestinian Recall@10 reproduces the recorded metric",
+      "passed": true,
+      "details": "recomputed=53.040877368; recorded=53.040877368"
+    },
+    {
+      "check": "palestinian MRR reproduces the recorded metric",
+      "passed": true,
+      "details": "recomputed=0.333110828; recorded=0.333110828"
+    },
+    {
+      "check": "arabizi similarity matrix is reproduced from the real embeddings",
+      "passed": true,
+      "details": "max_abs_error=0"
+    },
+    {
+      "check": "arabizi Recall@1 reproduces the recorded metric",
+      "passed": true,
+      "details": "recomputed=3.389830508; recorded=3.389830508"
+    },
+    {
+      "check": "arabizi Recall@5 reproduces the recorded metric",
+      "passed": true,
+      "details": "recomputed=6.081754736; recorded=6.081754736"
+    },
+    {
+      "check": "arabizi Recall@10 reproduces the recorded metric",
+      "passed": true,
+      "details": "recomputed=8.374875374; recorded=8.374875374"
+    },
+    {
+      "check": "arabizi MRR reproduces the recorded metric",
+      "passed": true,
+      "details": "recomputed=0.052849924; recorded=0.052849924"
+    },
+    {
+      "check": "controlled Control/Treatment similarity matrices are finite and square",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check": "controlled Control Recall@1 reproduces the saved result",
+      "passed": true,
+      "details": "recomputed=0.033898305; recorded=0.033898305"
+    },
+    {
+      "check": "controlled Control Recall@5 reproduces the saved result",
+      "passed": true,
+      "details": "recomputed=0.060817547; recorded=0.060817547"
+    },
+    {
+      "check": "controlled Control Recall@10 reproduces the saved result",
+      "passed": true,
+      "details": "recomputed=0.083748754; recorded=0.083748754"
+    },
+    {
+      "check": "controlled Control MRR reproduces the saved result",
+      "passed": true,
+      "details": "recomputed=0.052684895; recorded=0.052684895"
+    },
+    {
+      "check": "controlled Treatment Recall@1 reproduces the saved result",
+      "passed": true,
+      "details": "recomputed=0.021934197; recorded=0.021934197"
+    },
+    {
+      "check": "controlled Treatment Recall@5 reproduces the saved result",
+      "passed": true,
+      "details": "recomputed=0.047856431; recorded=0.047856431"
+    },
+    {
+      "check": "controlled Treatment Recall@10 reproduces the saved result",
+      "passed": true,
+      "details": "recomputed=0.064805583; recorded=0.064805583"
+    },
+    {
+      "check": "controlled Treatment MRR reproduces the saved result",
+      "passed": true,
+      "details": "recomputed=0.039788836; recorded=0.039788836"
+    }
+  ],
+  "max_similarity_matrix_absolute_error": {
+    "english": 0.0,
+    "msa": 0.0,
+    "palestinian": 0.0,
+    "arabizi": 0.0
+  },
+  "sha256_manifest": "results/reference/local_artifact_sha256.csv",
+  "notes": [
+    "Historical multilingual text metadata does not identify an immutable model revision and reports float16 inference; the original text-embedding extraction cell is not present in the supplied 39-cell notebook.",
+    "Historical video metadata records float32 model parameters but no immutable model revision.",
+    "The controlled-prefix similarity matrices and evaluation outputs are supplied; the paired Control/Treatment text embedding vectors are not.",
+    "The local artifact bundle is excluded from public Git by default. Check all source-data and derived-artifact terms before any redistribution."
+  ]
+}

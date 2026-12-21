@@ -1,0 +1,43 @@
+# Local/private research inputs and derived artifacts: never commit by default.
+data/local/
+project-data/
+private-data/
+
+# Generated experiment outputs and checkpoints.
+outputs/
+artifacts/
+checkpoints/
+*.tmp
+*.tmp.*
+*.npy
+*.npz
+*.safetensors
+*.pt
+*.pth
+*.mp4
+*.avi
+*.mov
+
+# Python tooling.
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+dist/
+build/
+*.egg-info/
+
+# OS/editor files.
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local secrets.
+.env
+.env.*
+!.env.example

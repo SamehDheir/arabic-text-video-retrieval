@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: >-
+  If you use this research code, please cite the repository and the underlying
+  datasets and model. Replace or supplement this citation when the manuscript
+  receives a stable public DOI or publication record.
+title: "Query-Form Sensitivity in Arabic Text-to-Video Retrieval"
+authors:
+  - family-names: Dheir
+    given-names: Sameh
+version: 0.1.0
+date-released: 2026-12-21
+type: software
+repository-code: "https://github.com/SamehDheir/arabic-text-to-video-retrieval"
+keywords:
+  - text-to-video retrieval
+  - Arabic NLP
+  - Palestinian Arabic
+  - Arabizi
+  - multilingual retrieval
+  - multimodal embeddings

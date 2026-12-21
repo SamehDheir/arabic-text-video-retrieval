@@ -1,0 +1,65 @@
+{
+  "study": {
+    "title": "Query-Form Sensitivity in Arabic Text-to-Video Retrieval",
+    "version": "0.1.0",
+    "task": "paragraph-to-whole-video retrieval",
+    "split": "test",
+    "num_queries": 1003,
+    "num_candidate_videos": 1003,
+    "query_conditions": ["english", "msa", "palestinian", "arabizi"],
+    "ground_truth": "matching video_id after exact ordered-index validation"
+  },
+  "encoder": {
+    "model_id": "mistralai/Mistral-Multimodal-Embed-1B",
+    "pinned_revision_for_fresh_runs": "bfdaf7bd6fd65a1c3c5cbb3cecf884ce153751ff",
+    "embedding_dimension": 1024,
+    "inference_precision_for_fresh_runs": "float32",
+    "trust_remote_code": true
+  },
+  "text_extraction": {
+    "batch_size": 16,
+    "checkpoint_chunk_size": 80,
+    "max_length": 512,
+    "normalize_embeddings": true,
+    "text_columns": ["english", "msa", "palestinian", "arabizi"]
+  },
+  "video_extraction": {
+    "frames_per_video": 16,
+    "sampling": "uniform including first and last frame",
+    "random_seeking": "primary",
+    "sequential_fallback": "count actual decodable frames and sample uniformly",
+    "processor_image_size": 224,
+    "checkpoint_chunk_size": 25,
+    "normalize_embeddings": true
+  },
+  "retrieval": {
+    "similarity": "cosine",
+    "implementation": "dot product over L2-normalized embeddings",
+    "metrics": ["Recall@1", "Recall@5", "Recall@10", "MRR"],
+    "tie_policy": "store best and worst rank; use worst rank for conservative primary results",
+    "bootstrap_resamples": 10000,
+    "main_pairwise_permutations_per_test": 10000,
+    "controlled_prefix_permutations": 50000,
+    "multiple_testing_correction": "Holm-Bonferroni",
+    "random_seed": 42
+  },
+  "controlled_prefix_ablation": {
+    "control_column": "arabizi_control",
+    "treatment_column": "prefix_joined_variant",
+    "targeted_prefix_patterns": ["el-", "w-", "b-", "l-", "3al-"],
+    "queries": 1003,
+    "changed_queries": 990,
+    "targeted_prefix_hyphen_occurrences": 5229,
+    "control_exact_matches": 1003,
+    "text_model_revision": "bfdaf7bd6fd65a1c3c5cbb3cecf884ce153751ff",
+    "text_inference_precision": "float32"
+  },
+  "historical_metadata_caveats": {
+    "original_multilingual_text_model_revision": null,
+    "original_multilingual_text_precision_metadata": "float16 inference (not independently verifiable from the supplied notebook)",
+    "historical_video_model_revision": null,
+    "historical_video_parameter_dtype": "torch.float32",
+    "historical_text_embedding_saved_dtype": "float32",
+    "historical_video_embedding_saved_dtype": "float32"
+  }
+}

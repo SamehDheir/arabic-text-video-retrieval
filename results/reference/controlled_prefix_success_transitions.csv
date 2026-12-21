@@ -1,0 +1,4 @@
+metric,both_success,control_only,treatment_only,neither_success
+Recall@1,21,13,1,968
+Recall@5,44,17,4,938
+Recall@10,61,23,4,915
